@@ -1,3 +1,7 @@
+> **This fork** of [UPEngineer/govee2mqtt-tap-to-run-fix](https://github.com/UPEngineer/govee2mqtt-tap-to-run-fix)
+> also applies [wez/govee2mqtt#761](https://github.com/wez/govee2mqtt/pull/761) (unmerged), so a Govee group
+> with a bad scene list no longer stops the whole bridge. Temporary, until an official release includes both.
+
 # govee2mqtt with the Tap-to-Run fix (Home Assistant add-on)
 
 A temporary Home Assistant app (add-on) for [govee2mqtt](https://github.com/wez/govee2mqtt) with a fix for

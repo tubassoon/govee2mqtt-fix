@@ -1,3 +1,3 @@
-name: govee2mqtt Tap-to-Run fix
-url: https://github.com/UPEngineer/govee2mqtt-tap-to-run-fix
-maintainer: UPEngineer
+name: govee2mqtt Tap-to-Run + group scene fix
+url: https://github.com/tubassoon/govee2mqtt-fix
+maintainer: tubassoon

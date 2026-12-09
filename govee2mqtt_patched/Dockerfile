@@ -9,8 +9,8 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /src
 RUN git clone https://github.com/wez/govee2mqtt.git . \
     && git checkout 6f5a844
-COPY tap-to-run-account-token.patch /tmp/
-RUN git apply /tmp/tap-to-run-account-token.patch \
+COPY tap-to-run-account-token.patch tolerate-group-scene-errors.patch /tmp/
+RUN git apply /tmp/tap-to-run-account-token.patch /tmp/tolerate-group-scene-errors.patch \
     && git diff --stat
 RUN cargo build --release --bin govee
 
